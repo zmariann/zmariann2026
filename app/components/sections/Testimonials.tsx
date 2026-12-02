@@ -23,7 +23,7 @@ export function Testimonials() {
           </div>
 
           <Text className="text-right">
-            — Kucsera Eszter Panna | Social media manager | Ludwig Múzeum
+            — Kucsera Eszter Panna | a Ludwig Múzeum közösségi média menedzsere
           </Text>
         </TextList>
 
@@ -42,7 +42,7 @@ export function Testimonials() {
           <Text>Természetesen nagyon jó szívvel&nbsp;ajánljuk.”</Text>
 
           <Text className="text-right">
-            — Sosity Beáta, a CTRL+ALT+CRIP Magazin&nbsp;társalapítója
+            — Sosity Beáta | a CTRL+ALT+CRIP Magazin&nbsp;társalapítója
           </Text>
         </TextList>
 
@@ -56,7 +56,7 @@ export function Testimonials() {
             [...]”
           </Text>
           <Text className="text-right">
-            — Varga Ildikó | tulajdonos | Fürge Füge Kft.
+            — Varga Ildikó | a Fürge Füge Kft. tulajdonosa
           </Text>
         </TextList>
         <TextList>
@@ -75,7 +75,7 @@ export function Testimonials() {
             jó szívvel ajánlom.”
           </Text>
           <Text className="text-right">
-            — Csángó Dániel, a CTRL+ALT+CRIP Magazin társalapítója
+            — Csángó Dániel | a CTRL+ALT+CRIP Magazin&nbsp;társalapítója
           </Text>
         </TextList>
       </div>

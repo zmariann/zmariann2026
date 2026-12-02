@@ -147,7 +147,7 @@ export default function CtrlAltCrip() {
               </Text>
               <Text>Természetesen nagyon jó szívvel&nbsp;ajánljuk.”</Text>
 
-              <Text>
+              <Text className="text-right">
                 — Sosity Beáta, a CTRL+ALT+CRIP Magazin&nbsp;társalapítója
               </Text>
               <div />
@@ -176,7 +176,7 @@ export default function CtrlAltCrip() {
                 is. Mariann munkája nem reprezentál, hanem jelenlétet hoz létre.
                 Nagyon jó szívvel&nbsp;ajánlom.”
               </Text>
-              <Text>
+              <Text className="text-right">
                 — Csángó Dániel, a CTRL+ALT+CRIP Magazin&nbsp;társalapítója
               </Text>
             </div>
