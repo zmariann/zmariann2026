@@ -20,13 +20,13 @@ export default function Moca() {
               />
 
               <div className="flex flex-col gap-2 mt-8">
-                <Text>grafika | Szmolka Zoltán</Text>
-                <Text>vágóképek | Szabó Zsófia</Text>
-                <Text>interjúk és utómunka | Zászlós Mariann</Text>
+                <Text>
+                  A videókat a nevekre kattintva a MOCA Taipei Instagram oldalán&nbsp;találod:
+                </Text>
               </div>
 
               <div className="flex flex-col gap-3 mt-8 sm:items-start items-center">
-                <div className="flex flex-col">
+                <div className="flex flex-col gap-5">
                   {" "}
                   <ExternalLink href="https://www.instagram.com/mocataipei/reel/DTu8CrLCZWV/">
                     Lee Mingwei
@@ -67,7 +67,10 @@ export default function Moca() {
                 preload="auto"
                 aria-hidden="true"
               >
-                <source src="/videos/01-lee-mingwei-small.mp4" type="video/mp4" />
+                <source
+                  src="/videos/01-lee-mingwei-small.mp4"
+                  type="video/mp4"
+                />
               </video>
             </div>
           </div>
