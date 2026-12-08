@@ -15,7 +15,7 @@ export function Intro() {
         </div>
         <div>
           {" "}
-          <TextList className=" mt-6">
+          <TextList className="md:text-left text-center mt-6">
             <Text>
               Ez a portfólió a számodra érdekes projektjeimet, munkáimat
               mutatja&nbsp;be.
