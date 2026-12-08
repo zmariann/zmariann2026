@@ -21,7 +21,8 @@ export default function Moca() {
 
               <div className="flex flex-col gap-2 mt-8">
                 <Text>
-                  A videókat a nevekre kattintva a MOCA Taipei Instagram oldalán&nbsp;találod:
+                  A videókat a nevekre kattintva a MOCA Taipei Instagram
+                  oldalán&nbsp;találod:
                 </Text>
               </div>
 

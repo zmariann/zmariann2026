@@ -10,22 +10,22 @@ export function About() {
         <div className="flex justify-center items-center">
           <div className="sm:max-w-xl md:max-w-full">
             <TextList>
-              <Text>Egy megrendelőm szerint valószínűleg ilyennek ismersz majd&nbsp;meg:</Text>
               <Text>
-                Tökre rugalmas, az ötleteidet, kéréseidet figyelembe vevő, saját
-                elképzelésekkel rendelkező, de soha nem tukmáló, felügyeletet nem igénylő&nbsp;kollégád.
-              </Text>
-              <Text>Így gondolkodom:</Text>
-              <Text>
-                Olyan tervezői folyamatokat valósítok meg, ahol a vizuális
-                elemek sosem csak úgy önmagukban vannak, hanem egy nagyobb
-                rendszer részei: pl. meglévő arculathoz illeszkednek, landing
-                oldaladat egészítik ki, közösségi média felületeid
-                kommunikációját&nbsp;támogatják…
+                A vállalkozásodnak készítek vizuális&nbsp;tartalmakat.
               </Text>
               <Text>
-                A látvány egésze, a vizuális elemek, a projekted tartalma és a
-                felhasználás módja, célja összhangban kell&nbsp;legyen.
+                Néhány év tapasztalatával a hátam mögött nagyrészt
+                rendezvényeket fotózom, hosszú és rövid videókat veszek fel
+                és&nbsp;vágok meg mindenféle témában.
+              </Text>
+              <Text>
+                A vizuális tartalmaim meglévő arculatodhozhoz illeszkednek,
+                landing oldaladat egészítik ki, közösségi média felületeid
+                kommunikációját&nbsp;támogatjá.
+              </Text>
+              <Text>
+                Úgy gondolom, hogy a látvány egésze, a vizuális elemek, a projekted tartalma és a
+                felhasználás módja, célja összhangban kell&nbsp;legyen, ezért erre törekszem.
               </Text>
             </TextList>
           </div>
