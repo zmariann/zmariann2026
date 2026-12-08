@@ -10,12 +10,12 @@ export function Intro() {
         <Heading level={1} color="carrot" className="text-center">
           Úgy tűnik éppen fotóst vagy videóst&nbsp;keresel.
         </Heading>
-        <TextList className="sm:text-center">
+        <TextList className="text-center mt-6">
           <Text>
             Ez a portfólió a számodra érdekes projektjeimet, munkáimat mutatja&nbsp;be.
           </Text>
           <Text>
-            Egy olyan hely ez, ahol megtalálható minden egyhelyen. Ennyi a&nbsp;szerepe.
+            Itt megtalálható minden egyhelyen. Ennyi a&nbsp;szerepe.
           </Text>
         </TextList>
       </div>
