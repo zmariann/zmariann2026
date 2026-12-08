@@ -15,8 +15,9 @@ export function Intro() {
             Ez a portfólió a számodra érdekes projektjeimet, munkáimat mutatja&nbsp;be.
           </Text>
           <Text>
-            Itt megtalálható minden egyhelyen. Ennyi a&nbsp;szerepe.
+            Itt megtalálható minden&nbsp;egyhelyen.
           </Text>
+          <Text>Ennyi a&nbsp;szerepe.</Text>
         </TextList>
       </div>
     </section>
